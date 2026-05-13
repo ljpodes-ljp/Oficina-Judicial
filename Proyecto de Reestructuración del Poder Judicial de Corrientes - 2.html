@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reorganización Poder Judicial Corrientes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+        .tab-active { border-bottom: 4px solid #1e40af; color: #1e40af; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- Header -->
+    <header class="bg-blue-900 text-white py-8 px-6 shadow-lg">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row justify-between items-center">
+            <div class="text-center md:text-left mb-4 md:mb-0">
+                <h1 class="text-3xl font-bold">Poder Judicial de Corrientes</h1>
+                <p class="text-blue-200 text-lg">Proyecto de Reorganización Funcional 2026</p>
+            </div>
+            <div class="flex gap-4">
+                <div class="text-right hidden md:block">
+                    <p class="text-sm font-semibold">Impulsado por:</p>
+                    <p class="text-xs">Dr. Fernando Niz | Dr. Eduardo Panseri</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto p-6">
+        
+        <!-- Intro Section -->
+        <section class="mb-12 bg-white rounded-2xl p-8 shadow-sm border border-slate-100">
+            <div class="flex flex-col md:flex-row gap-8 items-center">
+                <div class="flex-1">
+                    <h2 class="text-2xl font-bold mb-4 text-blue-900">¿Por qué el cambio?</h2>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        El esquema actual ha quedado superado por el crecimiento institucional y la digitalización. Se busca jubilar normativas de "ley de proceso militar" para pasar a un modelo de <strong>gestión estratégica</strong>.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-blue-50 p-3 rounded-lg border-l-4 border-blue-500">
+                            <span class="block font-bold text-blue-900 text-sm">Cero Costo Fiscal</span>
+                            <span class="text-xs text-slate-500">Sin impacto presupuestario</span>
+                        </div>
+                        <div class="bg-green-50 p-3 rounded-lg border-l-4 border-green-500">
+                            <span class="block font-bold text-green-900 text-sm">Capital Humano</span>
+                            <span class="text-xs text-slate-500">Revalorización del personal</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex-1 flex justify-center">
+                    <div class="relative">
+                        <div class="absolute -inset-1 bg-blue-500 rounded-lg blur opacity-25"></div>
+                        <div class="relative bg-white p-2 rounded-lg shadow-xl">
+                             <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&q=80&w=400" alt="Justicia Moderna" class="rounded border">
+                             <p class="text-[10px] text-center mt-2 text-slate-400">Representación de la Justicia Moderna y Ágil</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ejes del Proyecto (Tabs) -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-center text-slate-800">Ejes de la Reestructuración</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-4">
+                        <i class="fa-solid fa-sitemap fa-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Rediseño Estructural</h3>
+                    <p class="text-sm text-slate-600">Integración de áreas afines para evitar duplicación de tareas y fragmentación. Coordinación centralizada pero ejecución descentralizada.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-full flex items-center justify-center text-indigo-600 mb-4">
+                        <i class="fa-solid fa-chart-line fa-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Gestión Basada en Datos</h3>
+                    <p class="text-sm text-slate-600">Creación de indicadores de gestión. Las decisiones ya no serán intuitivas, sino basadas en evidencia estadística real.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 card-hover">
+                    <div class="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center text-cyan-600 mb-4">
+                        <i class="fa-solid fa-user-gear fa-lg"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">Horizontalidad</h3>
+                    <p class="text-sm text-slate-600">Promover el trabajo colaborativo y concursos internos. Se elimina la burocracia rígida por una estructura de procesos.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Nueva Arquitectura Institucional -->
+        <section class="mb-12 bg-slate-900 text-white rounded-2xl p-8 shadow-xl">
+            <h2 class="text-2xl font-bold mb-8 text-center">La Nueva Arquitectura Institucional</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold">1</span>
+                        <div>
+                            <h4 class="font-semibold text-blue-300">Secretaría Administrativa Renovada</h4>
+                            <p class="text-sm text-slate-400">Pasa de ser una oficina de trámites a ser el motor de la eficiencia operativa del sistema.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold">2</span>
+                        <div>
+                            <h4 class="font-semibold text-blue-300">Oficina de Planificación Estratégica</h4>
+                            <p class="text-sm text-slate-400">Coordinación de políticas a largo plazo. (El Dr. Panseri propone integrar aquí la Gestión Judicial).</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <span class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center font-bold">3</span>
+                        <div>
+                            <h4 class="font-semibold text-blue-300">Nuevos Perfiles</h4>
+                            <p class="text-sm text-slate-400">Inclusión orgánica de arquitectos, médicos, contadores y especialistas en sistemas en la gestión de justicia.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+                    <img src="https://images.unsplash.com/photo-1454165833767-02654e59b220?auto=format&fit=crop&q=80&w=400" alt="Planificación" class="rounded-lg mb-4 opacity-80">
+                    <p class="text-xs text-center text-slate-500">Planificación y monitoreo constante de procesos judiciales.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Footer del documento -->
+        <div class="text-center bg-blue-50 p-8 rounded-2xl border-2 border-dashed border-blue-200">
+            <h3 class="text-xl font-bold text-blue-900 mb-2">Impacto en la Ciudadanía</h3>
+            <p class="text-slate-600 max-w-2xl mx-auto">
+                "El destinatario final de todo esto es la ciudadanía. Una administración sólida es el único camino para garantizar una justicia más cercana, ágil y transparente."
+            </p>
+            <div class="mt-6 font-semibold italic text-blue-700">
+                — Corrientes, 2026
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="mt-12 py-6 bg-white border-t border-slate-200 text-center text-slate-500 text-sm">
+        <p>Análisis basado en el Proyecto de Reorganización Funcional - STJ Corrientes</p>
+    </footer>
+
+</body>
+</html>
